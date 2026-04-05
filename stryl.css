@@ -9,7 +9,8 @@ body {
     border-color: #9CD5FF;
     background-color: #9CD5FF;
     border-style: solid;
-    border-radius: 30px;
+    border-radius: 90px;
+    
     
    
     
@@ -146,4 +147,20 @@ body {
     box-shadow: 0 0 20px #FF7DB0;
     transform: scale(1.1);
 
+}
+
+.ferramentas {
+    display: flex;              /* coloca lado a lado */
+    align-items: center;        /* alinha na vertical */
+    justify-content: space-between; /* espaço entre eles */
+    padding: 200px;
+}
+
+.textoferramentas {
+    max-width: 500px;
+}
+
+.imgferramentas img {
+    width: 350px;
+    transform: rotate(270deg); /* melhor que rotate direto */
 }
